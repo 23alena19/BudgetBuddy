@@ -1,0 +1,63 @@
+# Android Studio specific
+.idea/
+*.iml
+.gradle/
+local.properties
+
+# Gradle build
+/build/
+app/build/
+*/build/
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Android Studio captures folder
+captures/
+
+# Keystore files (for signing apps)
+*.jks
+*.keystore
+
+# Google Services (API keys, etc.)
+google-services.json
+app/google-services.json
+
+# NDK and other generated folders
+.cxx/
+.externalNativeBuild/
+
+# Misc
+.gradle/
+build/
+output.json
+
+# Temporary files
+*.tmp
+*.temp
+
+# JetBrains cache
+.idea/caches
+.idea/libraries
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# Kotlin specific
+*.kotlin_module
+
+# Backup & crash files
+*.orig
+*.bak
+*.swp
+
+# Android profiling files
+*.hprof
+
+# Signing configs
+signing.properties
