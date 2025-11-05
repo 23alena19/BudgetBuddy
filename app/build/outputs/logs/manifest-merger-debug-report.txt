@@ -1,0 +1,381 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:2:1-25:12
+INJECTED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:2:1-25:12
+INJECTED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:2:1-25:12
+INJECTED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:2:1-25:12
+MERGED from [androidx.navigation:navigation-common:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\cfd95e75dc84e83d7647e5151a245d41\transformed\navigation-common-2.8.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\21175904721c4fa0183e10562d6dd68a\transformed\navigation-common-ktx-2.8.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f9dc16d800de749f0e702b69d71ba388\transformed\navigation-runtime-2.8.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\7f03cf2a65ea17ece7720afdabfab538\transformed\navigation-runtime-ktx-2.8.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-fragment:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\3e8d78941cae8a24a1e06781f769cae8\transformed\navigation-fragment-2.8.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\9346c0a7d2f1ef32b9dd8f5f044fb388\transformed\navigation-fragment-ktx-2.8.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-ui-ktx:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\c302a88f07e0d62800e9cd402cbf2c86\transformed\navigation-ui-ktx-2.8.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-ui:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\81c9cde78d1700d4e584b35b5ebc42be\transformed\navigation-ui-2.8.3\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\e308425d5fd780106b595f4407b119f5\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f2d690ea875aea32f2afd48a533c6784\transformed\constraintlayout-2.2.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\badf177457dcf0cff91beb9206b59851\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\b9ad4b253a53d8e1aefd732630d8969e\transformed\appcompat-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\2b8eb3949bc548527c7dfcea203af35c\transformed\room-runtime-2.6.1\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\c105fbe15b73c5286bbc0d8a443a4993\transformed\room-ktx-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\ca7b9355f399c61d6db7d24d2722c0ef\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\401e2913960fcc5a3062e9a50d447bfc\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\ea86910cb1ab49d4d1a980980dc3e065\transformed\viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] C:\Users\CyberYou\.gradle\caches\8.13\transforms\e04040ee14c741d259178c5b50b8f956\transformed\fragment-ktx-1.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment:1.6.2] C:\Users\CyberYou\.gradle\caches\8.13\transforms\22fb4fddf6dc740473513345efdfc93a\transformed\fragment-1.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\cb6a29e5803da9334e8ae2a2bd1e4fac\transformed\activity-ktx-1.8.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\7ad164f4052bb4eddfd7aad825cc2c6e\transformed\activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\abaf1152df5d4fa7b7601932468f993a\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\9ee021446d1ddbe4f9e1354a3d8e58a9\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\9cacc6c07e6fa818a8dbbc9d78868e80\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1f93fede136eb039ca09b0743dd2df46\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f3fa0bb040d977d712836b838ba04515\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\5df19e189beb1e4ff8cb102d6f1a3cb3\transformed\core-ktx-1.13.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\47c86abac88307f17701aab4f2486646\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\cc595831efcf776493281bdac6cc8e72\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\4fc6928402fbf0b46ce9f64b83849822\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\98d4e1d8a3b16d0660cd99af650a6fdb\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\abca8e42f2da5f4463e9707ecef75b5f\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\917e29ba6c52b67bc252d50b7ee4ba5b\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\a55332dbd2513b68fa488b282babcf15\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.window:window:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\c8955c11db3d92a321cd922258897848\transformed\window-1.0.0\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.core:core:1.13.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f965ac8994af16d9da03715ec977ef24\transformed\core-1.13.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\954d3756b8c52eb6f310926ac109134c\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\19682ea95dd893ad1d699c7c6d72e404\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\2e07830cd755a59fe0738d8f357373ab\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\87ff45a1db74102509785a85c63325d4\transformed\lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\03ea1ddff8a849a07f5b8b68756f4144\transformed\lifecycle-viewmodel-2.8.3\AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\c8c4f57810b3c6501220bdd2fc198180\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\88e57d247db5cc4778f56475959261eb\transformed\lifecycle-viewmodel-savedstate-2.8.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\3bda05110dffdb400b69be2c8a7ada47\transformed\lifecycle-livedata-core-2.8.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\7a85b63a8c9108f58cd87aaf34158921\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\7a01d066225d0940c0841dbb31de47b8\transformed\lifecycle-livedata-core-ktx-2.8.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\e4461d72ccc278b20a15ca6eb114f635\transformed\lifecycle-livedata-2.8.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\d069f77c6b30eea866f2a5bec00acd8e\transformed\lifecycle-livedata-ktx-2.8.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\ef1ea0004c6fc8e329dc7f8c17ed4f7c\transformed\lifecycle-viewmodel-ktx-2.8.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1af901b635f09cefa560a392f14f6f3b\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\57e57f8c9c92b5739befcaba79294d76\transformed\sqlite-2.4.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\179f2c6c04e6bd76427d0171f502186d\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\ce2f32a2d126974dff9c6fb0680fb9dd\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\01356d42f3e8ce800f146471f2f76feb\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1cc1479e4397f1dfad3acdc4dba1b173\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\9974434f57d49a96d292e9e966376a4d\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\25c14d97f78327900ce111f8bd6116f8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\28affb303d64bcd8e28f19b21c35a240\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\bc187afe209f056e17453f4b2af010a9\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f2f95ce5f02573a4d82c0914cde498da\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\6d40df45d4c6f6e5bc785536b82a87b7\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\5cedb91747ef4cf4551469d0e4921247\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+	package
+		ADDED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:3:5-38
+		INJECTED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:2:11-69
+application
+ADDED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:5:5-23:19
+INJECTED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:5:5-23:19
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\e308425d5fd780106b595f4407b119f5\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\e308425d5fd780106b595f4407b119f5\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f2d690ea875aea32f2afd48a533c6784\transformed\constraintlayout-2.2.0\AndroidManifest.xml:7:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f2d690ea875aea32f2afd48a533c6784\transformed\constraintlayout-2.2.0\AndroidManifest.xml:7:5-20
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\2b8eb3949bc548527c7dfcea203af35c\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\2b8eb3949bc548527c7dfcea203af35c\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\401e2913960fcc5a3062e9a50d447bfc\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\401e2913960fcc5a3062e9a50d447bfc\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.window:window:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\c8955c11db3d92a321cd922258897848\transformed\window-1.0.0\AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.window:window:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\c8955c11db3d92a321cd922258897848\transformed\window-1.0.0\AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.core:core:1.13.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f965ac8994af16d9da03715ec977ef24\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f965ac8994af16d9da03715ec977ef24\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\7a85b63a8c9108f58cd87aaf34158921\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\7a85b63a8c9108f58cd87aaf34158921\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\25c14d97f78327900ce111f8bd6116f8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\25c14d97f78327900ce111f8bd6116f8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\28affb303d64bcd8e28f19b21c35a240\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\28affb303d64bcd8e28f19b21c35a240\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f965ac8994af16d9da03715ec977ef24\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:10:9-35
+	android:label
+		ADDED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:8:9-41
+	android:roundIcon
+		ADDED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:9:9-54
+	android:icon
+		ADDED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:7:9-43
+	android:allowBackup
+		ADDED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:6:9-35
+	android:theme
+		ADDED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:11:9-49
+activity#com.example.budgetbuddy.ui.main.MainActivity
+ADDED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:13:9-21:20
+	android:exported
+		ADDED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:15:13-36
+	android:theme
+		ADDED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:16:13-53
+	android:name
+		ADDED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:14:13-72
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:17:13-20:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:18:17-69
+	android:name
+		ADDED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:18:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:19:17-77
+	android:name
+		ADDED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml:19:27-74
+uses-sdk
+INJECTED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml
+MERGED from [androidx.navigation:navigation-common:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\cfd95e75dc84e83d7647e5151a245d41\transformed\navigation-common-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\cfd95e75dc84e83d7647e5151a245d41\transformed\navigation-common-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\21175904721c4fa0183e10562d6dd68a\transformed\navigation-common-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\21175904721c4fa0183e10562d6dd68a\transformed\navigation-common-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f9dc16d800de749f0e702b69d71ba388\transformed\navigation-runtime-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f9dc16d800de749f0e702b69d71ba388\transformed\navigation-runtime-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\7f03cf2a65ea17ece7720afdabfab538\transformed\navigation-runtime-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\7f03cf2a65ea17ece7720afdabfab538\transformed\navigation-runtime-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\3e8d78941cae8a24a1e06781f769cae8\transformed\navigation-fragment-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\3e8d78941cae8a24a1e06781f769cae8\transformed\navigation-fragment-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\9346c0a7d2f1ef32b9dd8f5f044fb388\transformed\navigation-fragment-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\9346c0a7d2f1ef32b9dd8f5f044fb388\transformed\navigation-fragment-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\c302a88f07e0d62800e9cd402cbf2c86\transformed\navigation-ui-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\c302a88f07e0d62800e9cd402cbf2c86\transformed\navigation-ui-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\81c9cde78d1700d4e584b35b5ebc42be\transformed\navigation-ui-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-ui:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\81c9cde78d1700d4e584b35b5ebc42be\transformed\navigation-ui-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\e308425d5fd780106b595f4407b119f5\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\e308425d5fd780106b595f4407b119f5\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f2d690ea875aea32f2afd48a533c6784\transformed\constraintlayout-2.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f2d690ea875aea32f2afd48a533c6784\transformed\constraintlayout-2.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\badf177457dcf0cff91beb9206b59851\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\badf177457dcf0cff91beb9206b59851\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\b9ad4b253a53d8e1aefd732630d8969e\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\b9ad4b253a53d8e1aefd732630d8969e\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\2b8eb3949bc548527c7dfcea203af35c\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\2b8eb3949bc548527c7dfcea203af35c\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\c105fbe15b73c5286bbc0d8a443a4993\transformed\room-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\c105fbe15b73c5286bbc0d8a443a4993\transformed\room-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\ca7b9355f399c61d6db7d24d2722c0ef\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\ca7b9355f399c61d6db7d24d2722c0ef\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\401e2913960fcc5a3062e9a50d447bfc\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\401e2913960fcc5a3062e9a50d447bfc\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\ea86910cb1ab49d4d1a980980dc3e065\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\ea86910cb1ab49d4d1a980980dc3e065\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] C:\Users\CyberYou\.gradle\caches\8.13\transforms\e04040ee14c741d259178c5b50b8f956\transformed\fragment-ktx-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] C:\Users\CyberYou\.gradle\caches\8.13\transforms\e04040ee14c741d259178c5b50b8f956\transformed\fragment-ktx-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] C:\Users\CyberYou\.gradle\caches\8.13\transforms\22fb4fddf6dc740473513345efdfc93a\transformed\fragment-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] C:\Users\CyberYou\.gradle\caches\8.13\transforms\22fb4fddf6dc740473513345efdfc93a\transformed\fragment-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\cb6a29e5803da9334e8ae2a2bd1e4fac\transformed\activity-ktx-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\cb6a29e5803da9334e8ae2a2bd1e4fac\transformed\activity-ktx-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\7ad164f4052bb4eddfd7aad825cc2c6e\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\7ad164f4052bb4eddfd7aad825cc2c6e\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\abaf1152df5d4fa7b7601932468f993a\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\abaf1152df5d4fa7b7601932468f993a\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\9ee021446d1ddbe4f9e1354a3d8e58a9\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\9ee021446d1ddbe4f9e1354a3d8e58a9\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\9cacc6c07e6fa818a8dbbc9d78868e80\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\9cacc6c07e6fa818a8dbbc9d78868e80\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1f93fede136eb039ca09b0743dd2df46\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1f93fede136eb039ca09b0743dd2df46\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f3fa0bb040d977d712836b838ba04515\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f3fa0bb040d977d712836b838ba04515\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\5df19e189beb1e4ff8cb102d6f1a3cb3\transformed\core-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\5df19e189beb1e4ff8cb102d6f1a3cb3\transformed\core-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\47c86abac88307f17701aab4f2486646\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\47c86abac88307f17701aab4f2486646\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\cc595831efcf776493281bdac6cc8e72\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\cc595831efcf776493281bdac6cc8e72\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\4fc6928402fbf0b46ce9f64b83849822\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\4fc6928402fbf0b46ce9f64b83849822\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\98d4e1d8a3b16d0660cd99af650a6fdb\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\98d4e1d8a3b16d0660cd99af650a6fdb\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\abca8e42f2da5f4463e9707ecef75b5f\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\abca8e42f2da5f4463e9707ecef75b5f\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\917e29ba6c52b67bc252d50b7ee4ba5b\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\917e29ba6c52b67bc252d50b7ee4ba5b\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\a55332dbd2513b68fa488b282babcf15\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\a55332dbd2513b68fa488b282babcf15\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\c8955c11db3d92a321cd922258897848\transformed\window-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\c8955c11db3d92a321cd922258897848\transformed\window-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f965ac8994af16d9da03715ec977ef24\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f965ac8994af16d9da03715ec977ef24\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\954d3756b8c52eb6f310926ac109134c\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\954d3756b8c52eb6f310926ac109134c\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\19682ea95dd893ad1d699c7c6d72e404\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\19682ea95dd893ad1d699c7c6d72e404\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\2e07830cd755a59fe0738d8f357373ab\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\2e07830cd755a59fe0738d8f357373ab\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\87ff45a1db74102509785a85c63325d4\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\87ff45a1db74102509785a85c63325d4\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\03ea1ddff8a849a07f5b8b68756f4144\transformed\lifecycle-viewmodel-2.8.3\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\03ea1ddff8a849a07f5b8b68756f4144\transformed\lifecycle-viewmodel-2.8.3\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\c8c4f57810b3c6501220bdd2fc198180\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\c8c4f57810b3c6501220bdd2fc198180\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\88e57d247db5cc4778f56475959261eb\transformed\lifecycle-viewmodel-savedstate-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\88e57d247db5cc4778f56475959261eb\transformed\lifecycle-viewmodel-savedstate-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\3bda05110dffdb400b69be2c8a7ada47\transformed\lifecycle-livedata-core-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\3bda05110dffdb400b69be2c8a7ada47\transformed\lifecycle-livedata-core-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\7a85b63a8c9108f58cd87aaf34158921\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\7a85b63a8c9108f58cd87aaf34158921\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\7a01d066225d0940c0841dbb31de47b8\transformed\lifecycle-livedata-core-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\7a01d066225d0940c0841dbb31de47b8\transformed\lifecycle-livedata-core-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\e4461d72ccc278b20a15ca6eb114f635\transformed\lifecycle-livedata-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\e4461d72ccc278b20a15ca6eb114f635\transformed\lifecycle-livedata-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\d069f77c6b30eea866f2a5bec00acd8e\transformed\lifecycle-livedata-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\d069f77c6b30eea866f2a5bec00acd8e\transformed\lifecycle-livedata-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\ef1ea0004c6fc8e329dc7f8c17ed4f7c\transformed\lifecycle-viewmodel-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\ef1ea0004c6fc8e329dc7f8c17ed4f7c\transformed\lifecycle-viewmodel-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1af901b635f09cefa560a392f14f6f3b\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1af901b635f09cefa560a392f14f6f3b\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\57e57f8c9c92b5739befcaba79294d76\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\57e57f8c9c92b5739befcaba79294d76\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\179f2c6c04e6bd76427d0171f502186d\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\179f2c6c04e6bd76427d0171f502186d\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\ce2f32a2d126974dff9c6fb0680fb9dd\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\ce2f32a2d126974dff9c6fb0680fb9dd\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\01356d42f3e8ce800f146471f2f76feb\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\01356d42f3e8ce800f146471f2f76feb\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1cc1479e4397f1dfad3acdc4dba1b173\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1cc1479e4397f1dfad3acdc4dba1b173\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\9974434f57d49a96d292e9e966376a4d\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\9974434f57d49a96d292e9e966376a4d\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\25c14d97f78327900ce111f8bd6116f8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\25c14d97f78327900ce111f8bd6116f8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\28affb303d64bcd8e28f19b21c35a240\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\28affb303d64bcd8e28f19b21c35a240\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\bc187afe209f056e17453f4b2af010a9\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\bc187afe209f056e17453f4b2af010a9\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f2f95ce5f02573a4d82c0914cde498da\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f2f95ce5f02573a4d82c0914cde498da\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\6d40df45d4c6f6e5bc785536b82a87b7\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\6d40df45d4c6f6e5bc785536b82a87b7\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\5cedb91747ef4cf4551469d0e4921247\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\5cedb91747ef4cf4551469d0e4921247\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\CyberYou\Downloads\BudgetBuddy_final\app\src\main\AndroidManifest.xml
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\2b8eb3949bc548527c7dfcea203af35c\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\2b8eb3949bc548527c7dfcea203af35c\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\2b8eb3949bc548527c7dfcea203af35c\transformed\room-runtime-2.6.1\AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\2b8eb3949bc548527c7dfcea203af35c\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\2b8eb3949bc548527c7dfcea203af35c\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\401e2913960fcc5a3062e9a50d447bfc\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\7a85b63a8c9108f58cd87aaf34158921\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\7a85b63a8c9108f58cd87aaf34158921\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\28affb303d64bcd8e28f19b21c35a240\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\CyberYou\.gradle\caches\8.13\transforms\28affb303d64bcd8e28f19b21c35a240\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\401e2913960fcc5a3062e9a50d447bfc\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\401e2913960fcc5a3062e9a50d447bfc\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\401e2913960fcc5a3062e9a50d447bfc\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\401e2913960fcc5a3062e9a50d447bfc\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\401e2913960fcc5a3062e9a50d447bfc\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\401e2913960fcc5a3062e9a50d447bfc\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\401e2913960fcc5a3062e9a50d447bfc\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\c8955c11db3d92a321cd922258897848\transformed\window-1.0.0\AndroidManifest.xml:25:9-27:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\c8955c11db3d92a321cd922258897848\transformed\window-1.0.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\c8955c11db3d92a321cd922258897848\transformed\window-1.0.0\AndroidManifest.xml:26:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\c8955c11db3d92a321cd922258897848\transformed\window-1.0.0\AndroidManifest.xml:28:9-30:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\c8955c11db3d92a321cd922258897848\transformed\window-1.0.0\AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\c8955c11db3d92a321cd922258897848\transformed\window-1.0.0\AndroidManifest.xml:29:13-51
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f965ac8994af16d9da03715ec977ef24\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f965ac8994af16d9da03715ec977ef24\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f965ac8994af16d9da03715ec977ef24\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+permission#com.example.budgetbuddy.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f965ac8994af16d9da03715ec977ef24\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f965ac8994af16d9da03715ec977ef24\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f965ac8994af16d9da03715ec977ef24\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f965ac8994af16d9da03715ec977ef24\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f965ac8994af16d9da03715ec977ef24\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.budgetbuddy.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f965ac8994af16d9da03715ec977ef24\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\f965ac8994af16d9da03715ec977ef24\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\7a85b63a8c9108f58cd87aaf34158921\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\7a85b63a8c9108f58cd87aaf34158921\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\CyberYou\.gradle\caches\8.13\transforms\7a85b63a8c9108f58cd87aaf34158921\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\CyberYou\.gradle\caches\8.13\transforms\1a92415c943aff641bf1af5ac0e324ae\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92

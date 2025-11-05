@@ -1,0 +1,22 @@
+<navigation
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:id="@+id/nav_graph"
+app:startDestination="@id/expenseListFragment" >
+<fragment
+    android:id="@+id/expenseListFragment"
+    android:name="com.example.budgetbuddy.ui.fragments.ExpenseListFragment"
+    android:label="Витрати"
+    tools:layout="@layout/fragment_expense_list" />
+<fragment
+    android:id="@+id/addExpenseFragment"
+    android:name="com.example.budgetbuddy.ui.fragments.AddExpenseFragment"
+    android:label="Додати"
+    tools:layout="@layout/fragment_add_expense" />
+<fragment
+    android:id="@+id/statisticsFragment"
+    android:name="com.example.budgetbuddy.ui.fragments.StatisticsFragment"
+    android:label="Статистика"
+    tools:layout="@layout/fragment_statistics" />
+</navigation>
